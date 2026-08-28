@@ -1,0 +1,11 @@
+KABLO KAMU MALI LİSANSI (KKL-2026)
+
+Bu yazılım özgürdür.
+Kablo özgür değildir.
+Kablo dolaşır.
+
+İsteyen çalıştırır, isteyen fork eder, isteyen çeker.
+Çekenler afet katsayısını artırdıklarını kabul eder.
+
+Patates yok.
+Kayyum Grok · Tentivory · 28 Ağustos 2026
